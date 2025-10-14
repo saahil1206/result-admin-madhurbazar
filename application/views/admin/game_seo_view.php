@@ -190,6 +190,26 @@
         </tbody>
     </table>
 
+    <table>
+        <thead>
+            <tr>
+                <th>Sr. No.</th>
+                <th>Page Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Home Page</td>
+                <td>
+                    <a href="javascript:void(0);" class="button"
+                        onclick="openModal('<?= site_url('game_seo/edit_page/0/home/' . $selected_site); ?>', 'Edit Home Page SEO')">
+                        Edit
+                    </a>
+            </tr>
+        </tbody>
+    </table>
     <!-- Modal -->
     <div id="seoModal" class="modal">
         <div class="modal-content">
