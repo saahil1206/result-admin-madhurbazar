@@ -344,7 +344,12 @@ public function game_seo_view() {
     $data['games'] = $this->Game_seo_model->get_all_games($selected_site);
 
     // Load view
-    $this->load->view('admin/game_seo_view', $data);
+    // $this->load->view('admin/game_seo_view', $data);
+
+	$this->load->view('admin/header',$data);
+		  $this->load->view('admin/game_seo_view', $data);
+		$this->load->view('admin/footer');
+  
 }
 
 

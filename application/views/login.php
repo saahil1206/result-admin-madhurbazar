@@ -192,7 +192,7 @@
                                         <div class="c-registration__item">
                                             <div class="c-registration__tabs"><br><br>
                                                 <div class="c-registration__tab active  c-registration__tab--full_reg">
-                                                  <H1>  SM1  </H1> 
+                                                  <H1>  SM </H1> 
                                                     </div><br>
 
                                             <h3 style="color:#fff">Login Here</h3></div>
