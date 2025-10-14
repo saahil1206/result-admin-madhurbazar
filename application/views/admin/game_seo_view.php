@@ -77,7 +77,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-         background: rgba(0, 0, 0, 0.4);
+            background: rgba(0, 0, 0, 0.4);
             justify-content: center;
             align-items: center;
             z-index: 9999;
@@ -91,7 +91,7 @@
             max-height: 85%;
             overflow-y: auto;
             border-radius: 6px;
-             box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
             position: relative;
             animation: fadeIn 0.3s ease;
         }
@@ -146,8 +146,7 @@
 <body>
 
     <h2>Game SEO List</h2>
-<!-- 
-  <form method="get" action="<?= site_url('Admin/game_seo_view'); ?>"></form>
+    <form method="get" action="<?= site_url('Admin/game_seo_view'); ?>">
         <label>Select Site:</label>
         <select name="site_id" onchange="this.form.submit()">
             <?php foreach ($sites as $site) {
@@ -155,55 +154,31 @@
                 echo "<option value='{$site->id}' $selected>{$site->name}</option>";
             } ?>
         </select>
-    </form> -->
-
-   <form method="get" action="<?= site_url('Admin/game_seo_view'); ?>">
-    <label>Select Site:</label>
-    <select name="site_id" onchange="this.form.submit()">
-        <?php foreach ($sites as $site) {
-            $selected = ($selected_site == $site->id) ? 'selected' : '';
-            echo "<option value='{$site->id}' $selected>{$site->name}</option>";
-        } ?>
-    </select>
-</form>
-
+    </form>
     <table>
         <thead>
             <tr>
-                      <th>Sr. No.</th> <!-- New column -->
-                <!-- <th>ID</th> -->
+                <th>Sr. No.</th>
                 <th>Bazar Name</th>
                 <th>Actions</th>
             </tr>
         </thead>
         <tbody>
             <?php if (!empty($games)) {
-                 $sr_no = 1; // initialize serial num
+                $sr_no = 1;
                 foreach ($games as $game) { ?>
                     <tr>
-                           <td><?= $sr_no++; ?></td> <!-- Serial number -->
+                        <td><?= $sr_no++; ?></td>
                         <td><?= $game->bazar_name ?></td>
                         <td>
-                            <!-- <a href="javascript:void(0);" class="button" onclick="openModal('<?= site_url('game_seo/edit_page/' . $game->id . '/jodi/' . $selected_site); ?>',
-                     'Edit Jodi - <?= $game->bazar_name ?>')">
+                            <a href="javascript:void(0);" class="button"
+                                onclick="openModal('<?= site_url('game_seo/edit_page/' . $game->id . '/jodi/' . $selected_site); ?>', 'Edit Jodi - <?= $game->bazar_name ?>')">
                                 Edit Jodi
                             </a>
-
-                            <a href="javascript:void(0);" class="button" onclick="openModal('<?= site_url('game_seo/edit_page/' . $game->id . '/pana/' . $selected_site); ?>',
-                     'Edit Pana - <?= $game->bazar_name ?>')">
+                            <a href="javascript:void(0);" class="button"
+                                onclick="openModal('<?= site_url('game_seo/edit_page/' . $game->id . '/pana/' . $selected_site); ?>', 'Edit Pana - <?= $game->bazar_name ?>')">
                                 Edit Pana
-                            </a> -->
-
-
-
-
-<a href="javascript:void(0);" class="button" onclick="openModal('<?= site_url('game_seo/edit_page/' . $game->id . '/jodi/' . $selected_site); ?>', 'Edit Jodi - <?= $game->bazar_name ?>')">Edit Jodi</a>
-
-<a href="javascript:void(0);" class="button" onclick="openModal('<?= site_url('game_seo/edit_page/' . $game->id . '/pana/' . $selected_site); ?>', 'Edit Pana - <?= $game->bazar_name ?>')">Edit Pana</a>
-
-
-
-
+                            </a>
                         </td>
                     </tr>
                 <?php }
@@ -242,7 +217,6 @@
             document.getElementById('seoModal').style.display = 'none';
         }
     </script>
-
 </body>
 
 </html>
