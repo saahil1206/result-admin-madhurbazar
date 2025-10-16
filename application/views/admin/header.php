@@ -80,7 +80,7 @@ if($_SESSION['access_level']!=1and $_SESSION['access_level']!=7){
                 <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userSettings">
                   <div class="header-profile-actions">
                     <div class="header-user-profile">
-                      <h5 style="text-transform: uppercase;font-size:18px;"><?php echo $username; ?></h5>
+                      <h5 style="text-transform: uppercase;font-size:18px;"><?php if (isset($username)) { echo $username; } ?></h5>
                       <?php
                       if($_SESSION['access_level']==1){
                       ?>
