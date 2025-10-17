@@ -66,6 +66,7 @@ $route['MultiPatti/index'] = 'MultiPatti/index';
 $route['Family/index'] = 'Family/index';
 $route['AllPatti/index'] = 'AllPatti/index';
 $route['Jodi/index'] = 'Jodi/index';
+$route['post_result_data'] = 'Login/post_result';
 // $route['owner'] = 'auth/login';
 // $route['superadmin'] = 'auth/login';
 // $route['admin'] = 'auth/login';
