@@ -208,6 +208,33 @@
                         Edit
                     </a>
             </tr>
+            <tr>
+                <td>2</td>
+                <td>About Us</td>
+                <td>
+                    <a href="javascript:void(0);" class="button"
+                        onclick="openModal('<?= site_url('game_seo/edit_page/0/about-us/' . $selected_site); ?>', 'Edit About Us Page SEO')">
+                        Edit
+                    </a>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Term & Condition</td>
+                <td>
+                    <a href="javascript:void(0);" class="button"
+                        onclick="openModal('<?= site_url('game_seo/edit_page/0/term-condition/' . $selected_site); ?>', 'Edit Term Condition Page SEO')">
+                        Edit
+                    </a>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Privacy Policy</td>
+                <td>
+                    <a href="javascript:void(0);" class="button"
+                        onclick="openModal('<?= site_url('game_seo/edit_page/0/privacy-policy/' . $selected_site); ?>', 'Edit Privacy Policy Page SEO')">
+                        Edit
+                    </a>
+            </tr>
         </tbody>
     </table>
     <!-- Modal -->
